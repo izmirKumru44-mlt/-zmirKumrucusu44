@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Efsane İzmir Kumrucusu</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{box-sizing:border-box;font-family:Arial}
+body{
+    margin:0;
+    background:url("https://images.unsplash.com/photo-1528605248644-14dd04022da1") no-repeat center center fixed;
+    background-size:cover;
+    color:white;
+}
+.overlay{
+    min-height:100vh;
+    background:rgba(0,0,0,0.6);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+.card{
+    width:100%;
+    max-width:420px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+    border-radius:20px;
+    padding:20px;
+    box-shadow:0 0 30px rgba(0,0,0,0.6);
+}
+.header{
+    background:#f39c12;
+    padding:15px;
+    border-radius:15px;
+    text-align:center;
+}
+.header h1{margin:0;font-size:22px}
+.header p{margin:5px 0 0;font-size:14px}
+
+.section{margin-top:15px}
+.section-title{
+    background:#f39c12;
+    display:inline-block;
+    padding:6px 12px;
+    border-radius:8px;
+    margin-bottom:8px;
+    font-weight:bold;
+    font-size:14px;
+}
+.menu-item{
+    display:flex;
+    justify-content:space-between;
+    padding:8px 0;
+    border-bottom:1px solid rgba(255,255,255,0.25);
+}
+.price{color:#ffd27d;font-weight:bold}
+
+.call-box{
+    background:white;
+    color:black;
+    border-radius:15px;
+    padding:15px;
+    margin-top:20px;
+    text-align:center;
+}
+.call-box h3{margin-top:0}
+.call-btn{
+    display:block;
+    background:#2ecc71;
+    color:white;
+    text-decoration:none;
+    padding:12px;
+    border-radius:30px;
+    margin:8px 0;
+    font-weight:bold;
+}
+
+.qr img{width:140px;margin-top:10px}
+
+.footer{
+    text-align:center;
+    font-size:13px;
+    margin-top:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+<div class="card">
+
+<div class="header">
+<h1>🥪 EFSANE İZMİR KUMRUCUSU</h1>
+<p>Malatya'nın En İyi Kumrusu!</p>
+</div>
+
+<div class="section">
+<div class="section-title">🥪 MEŞHUR KUMRULAR</div>
+<div class="menu-item"><span>Spesiyal Kumru</span><span class="price">180 TL</span></div>
+<div class="menu-item"><span>Kavurmalı Kumru</span><span class="price">210 TL</span></div>
+<div class="menu-item"><span>Çeşme Kumru</span><span class="price">150 TL</span></div>
+</div>
+
+<div class="section">
+<div class="section-title">🍔 KASAP BURGERLER</div>
+<div class="menu-item"><span>Jumbo Kasap Burger</span><span class="price">250 TL</span></div>
+<div class="menu-item"><span>Kasap Burger</span><span class="price">200 TL</span></div>
+</div>
+
+<div class="call-box">
+<h3>🔥 HEMEN SİPARİŞ VER</h3>
+
+<a href="tel:05300811844" class="call-btn">📞 0530 081 18 44</a>
+<a href="tel:05313189506" class="call-btn">📞 0531 318 95 06</a>
+
+<p><b>Instagram</b></p>
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.instagram.com/efsane_izmirkumru_44/">
+</div>
+
+<div class="footer">
+📍 Abdulgaffar Mah. Davutoğlu Sk. No: 8/D – MALATYA
+</div>
+
+</div>
+</div>
+
+</body>
+</html>
